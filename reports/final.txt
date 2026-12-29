@@ -1,0 +1,15 @@
+photos 40  card found 35  wrong card 0  corner error median 0.06 mm
+lines found 556 of 630, extra 0; seconds per photo 4.5
+sharp enough             lines  546  bias +0.003  median error 0.015  90% within 0.051  off by over 20%: 0.009
+too small for the photo  lines   25  bias +0.017  median error 0.052  90% within 0.091  off by over 20%: 0.000
+small letters            lines  490  bias +0.003  median error 0.014  90% within 0.039  off by over 20%: 0.004
+capitals                 lines   56  bias -0.016  median error 0.057  90% within 0.088  off by over 20%: 0.054
+light on dark            lines   86  bias +0.000  median error 0.012  90% within 0.038  off by over 20%: 0.000
+true x 0.5-0.9 mm        lines    7  bias +0.008  median error 0.034  90% within 0.062  off by over 20%: 0.000
+true x 0.9-1.2 mm        lines   84  bias -0.000  median error 0.020  90% within 0.049  off by over 20%: 0.000
+true x 1.2-2 mm          lines  223  bias +0.010  median error 0.017  90% within 0.060  off by over 20%: 0.004
+true x 2-6 mm            lines  232  bias -0.001  median error 0.011  90% within 0.030  off by over 20%: 0.017
+smallest print per photo: median error 0.015  within 10%: 1.000 of 35
+capitals told apart 0.991
+worst [(1.38, 2.09, 50014, True), (1.38, 2.09, 50014, True), (1.37, 1.81, 50018, True), (0.72, 3.06, 50026, False), (0.74, 2.2, 50028, False), (1.09, 1.27, 50021, True), (1.09, 1.27, 50021, True), (1.09, 1.27, 50021, True), (0.91, 1.52, 50031, True), (1.08, 1.16, 50004, False), (1.08, 1.84, 50013, True), (1.08, 1.84, 50013, True)]
+no card / wrong card [(50007, None), (50019, None), (50024, None), (50034, None), (50039, None)]

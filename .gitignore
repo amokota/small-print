@@ -1,0 +1,5 @@
+__pycache__/
+.pytest_cache/
+reports/tune_*.json
+reports/test_[1-4]*.json
+reports/test_9000.json

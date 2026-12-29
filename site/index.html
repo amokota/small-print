@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Small Print: how big is that text, really?</title>
+<meta name="description" content="Photograph a label next to a bank card and get the letter size in millimetres. Runs in your browser.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <p class="name">Small Print</p>
+  <h1>Is this text too small to read?</h1>
+  <p class="lead">Lay a bank card, back side up, next to the text and take a photo. You get the letter size in millimetres and how close you have to hold it.</p>
+  <div class="actions">
+    <label class="btn primary"><input id="file" type="file" accept="image/*">Choose or take a photo</label>
+    <button class="btn" id="sample" type="button">Try the example</button>
+  </div>
+  <p class="quiet">The photo stays on your device. Nothing is uploaded.</p>
+</header>
+
+<main id="work" hidden>
+  <section class="stage" aria-label="Photo">
+    <div id="frame"><canvas id="photo"></canvas><svg id="marks" role="group" aria-label="Lines of text found in the photo"></svg></div>
+    <p id="status" role="status"></p>
+    <p class="quiet" id="help" hidden>Tap a line to see its size. If the blue frame is not exactly on the card, drag its corners.</p>
+  </section>
+  <aside id="result" aria-live="polite"></aside>
+</main>
+
+<section class="notes">
+  <h2>For a correct size</h2>
+  <ul>
+    <li><b>Same height.</b> Put the card flat beside the text, on the same surface. If the text is 1 cm closer to the camera than the card, the size comes out about 4% too big.</li>
+    <li><b>Close and sharp.</b> Label and card should fill the photo. Text that is too blurred to measure is shown in grey.</li>
+    <li><b>Flat text only.</b> On a round bottle, measure only the part that faces you.</li>
+    <li><b>Any card in bank card size works</b>, such as a loyalty or transport card. Cover the number or use the back.</li>
+  </ul>
+  <h2>What the numbers mean</h2>
+  <p>Sizes are the height of a small “x”. EU food law asks for at least <b>1.2 mm</b> for mandatory information, or 0.9 mm when the largest side of the pack is under 80 cm² (<a href="https://www.legislation.gov.uk/eur/2011/1169/article/13">Regulation 1169/2011, Article 13</a>). Slogans and other voluntary text do not have to follow it. This is a measurement, not legal advice.</p>
+  <p>Reading distance uses the finding that people read at full speed when the small “x” covers at least 0.2 degrees of view (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3428264">Legge and Bigelow, 2011</a>). For weaker eyesight the distance is reduced in proportion, which is an estimate.</p>
+</section>
+<script type="module" src="app.js"></script>
+</body>
+</html>
