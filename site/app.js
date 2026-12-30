@@ -15,7 +15,7 @@ worker.onmessage = ({ data: r }) => {
   if (r.id !== job) return; data = r;
   if (!r.found) { const { width: w, height: h } = canvas, s = Math.min(w, h) * .22; data.card = { quad: [[w / 2 - s, h / 2 - s * .63], [w / 2 + s, h / 2 - s * .63], [w / 2 + s, h / 2 + s * .63], [w / 2 - s, h / 2 + s * .63]] }; }
   picked = smallest(r.lines);
-  $("#status").textContent = !r.found ? "No card found. Drag the blue corners onto the corners of the card, or take a new photo with the whole card visible." : !r.lines.length ? "The card was found, but no readable line of text. Go closer and hold the phone still." : !picked ? "Tap a line to see its size." : "";
+  $("#status").textContent = !r.found ? "No card found. Drag the blue corners onto the corners of the card, or take a new photo with the whole card visible, on a surface of another colour than the card." : !r.lines.length ? "The card was found, but no readable line of text. Go closer and hold the phone still." : !picked ? "Tap a line to see its size." : "";
   if (r.found && picked && blurredSmaller(r.lines, picked.xMm)) $("#status").textContent = "There is smaller print here, too blurred to measure (grey). Go closer and take another photo to check it.";
   $("#help").hidden = !r.found; draw(); show();
 };

@@ -38,7 +38,7 @@ Final run on 40 computer-made 12-megapixel photos with random labels, cards, til
 | Card found without help | 35 of 40 photos, never a wrong object |
 | Card wrongly reported in real phone photos without a card | 0 of 70 |
 
-If the card is not found, you drag four corners onto it.
+If the card is not found, you drag four corners onto it. This happens mostly when the card has the same colour as what it lies on.
 
 **What is not tested yet:** photos taken by hand of real packs measured with a ruler. The accuracy above is for flat, computer-made photos, so expect it to be lower on glossy, curved or crumpled packs.
 
